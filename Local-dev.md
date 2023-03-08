@@ -1,5 +1,16 @@
-* Clone the repo.
-* Run the following in separate terminals in order:
+First Clone the repo.
+
+Second, make sure your connected to a cluster, got kubectl command working, and your local .kube/config is good.
+
+Then, from the project root:
+
+```bash
+kubectl apply -f ./manifests/namespace.yaml
+kubectl apply -n kubefill -f ./manifests/secret-admin.yaml
+kubectl apply -n kubefill -f ./manifests/secret-jwt.yaml
+```
+
+* Finally, run the following in separate terminals in order:
 
 ```bash
 # start the postgres db
