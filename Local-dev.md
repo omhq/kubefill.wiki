@@ -10,7 +10,7 @@ kubectl apply -n kubefill -f ./manifests/secret-admin.yaml
 kubectl apply -n kubefill -f ./manifests/secret-jwt.yaml
 ```
 
-* Finally, run the following in separate terminals in order:
+Finally, run the following in separate terminals in order:
 
 ```bash
 # start the postgres db
